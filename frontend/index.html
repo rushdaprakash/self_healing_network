@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Self-Healing Network</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>🧠 Self-Healing Network Dashboard</h1>
+
+<div class="container">
+
+    <div class="card">
+        <h2>📈 Traffic</h2>
+        <canvas id="trafficChart"></canvas>
+    </div>
+
+    <div class="card">
+        <h2>🚨 Alerts</h2>
+        <ul id="alerts"></ul>
+    </div>
+
+    <div class="card">
+        <h2>🧠 RL Decisions</h2>
+        <p id="decision">Waiting...</p>
+    </div>
+
+    <div class="card">
+        <h2>⚙️ Actions</h2>
+        <ul id="actions"></ul>
+    </div>
+
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>
